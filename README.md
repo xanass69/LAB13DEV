@@ -46,6 +46,3 @@ L'application communique avec un serveur local (ex: WAMP, XAMPP).
 
 <img width="469" height="269" alt="13dvv" src="https://github.com/user-attachments/assets/e69cacc1-6217-4b09-af7e-551aa1b3218a" />
 
-## Licence
-
-[Type de licence, ex: MIT]
